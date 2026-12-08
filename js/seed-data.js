@@ -1,5 +1,5 @@
 window.GRADES_META = [
-  { grade: "Computer ", slug: "computer", short: "Cmpt", label: "Computer", color: "#0F6E8C", w: "clamp(66px,11vw,92px)", h: "clamp(208px,34vw,286px)" },
+  { grade: "Computer", slug: "computer", short: "Cmpt", label: "Computer", color: "#0F6E8C", w: "clamp(66px,11vw,92px)", h: "clamp(208px,34vw,286px)" },
   { grade: "French",           slug: "french",           short: "FR", label: "French",           color: "#1B7F79", w: "clamp(64px,10.5vw,90px)", h: "clamp(200px,33vw,276px)" },
   { grade: "Social Studies",   slug: "social-studies",   short: "SS", label: "Social Studies",   color: "#B8532A", w: "clamp(68px,11.5vw,94px)", h: "clamp(215px,35vw,296px)" }
 ];
@@ -9,12 +9,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g4",
     grade: "Computer Science",
-    title: "Grade 4 — My First Network & Moving Sprite",
+    title: "Grade 4 — Basic Devices & Simple Blocks",
     description:
-      "Students illustrate a simple home or classroom network with connected devices and data flow, and build a basic Scratch animation showing movement, speech, and simple motion blocks.",
+      "Students identify basic computer parts and build a short interactive sequence using simple motion and visual blocks.",
     outcomes: [
-      "Identify basic devices and how information moves between them.",
-      "Create a short interactive sequence using basic motion and looks blocks."
+      "Identify basic digital devices and their everyday roles.",
+      "Create a short interactive sequence using simple blocks."
     ],
     video_url: "",
     teacher_name: "",
@@ -26,12 +26,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g5",
     grade: "Computer Science",
-    title: "Grade 5 — Network Connections & Interactive Story",
+    title: "Grade 5 — Connections & Interactive Story",
     description:
-      "Students model wired and wireless network connections and design an interactive story or game using events, loops, and visual dialogue.",
+      "Students explore simple connections and design an interactive story or sequence using clear events and loops.",
     outcomes: [
-      "Differentiate between wired and wireless connections in a network diagram.",
-      "Use events and loops to control character actions smoothly."
+      "Recognize how connected devices share information.",
+      "Use events and loops to guide interactive actions."
     ],
     video_url: "",
     teacher_name: "",
@@ -43,12 +43,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g6",
     grade: "Computer Science",
-    title: "Grade 6 — Data Packets & Scratch Game Logic",
+    title: "Grade 6 — Data Flow & Logic Blocks",
     description:
-      "Students demonstrate how data packets travel across a network and build a Scratch project using variables, conditions, and score tracking.",
+      "Students trace how data moves in a digital task and build a project using conditions, variables, and clear steps.",
     outcomes: [
-      "Explain how data packets help send information reliably.",
-      "Apply conditional statements and variables in an interactive project."
+      "Trace basic data movement in a digital task.",
+      "Apply conditions and variables in an interactive project."
     ],
     video_url: "",
     teacher_name: "",
@@ -60,12 +60,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g7",
     grade: "Computer Science",
-    title: "Grade 7 — Network Topology & Structured Programming",
+    title: "Grade 7 — System Structure & Multi-Step Logic",
     description:
-      "Students design a structured network layout with clear roles for nodes and routers, and develop a multi-scene program using broadcast messages and variables.",
+      "Students map out simple system parts and create a structured project using messages, variables, and organized steps.",
     outcomes: [
-      "Map out core network components and their communication roles.",
-      "Coordinate actions across scenes using events and variables."
+      "Identify key parts of a digital system and their roles.",
+      "Coordinate multi-step actions clearly using logic blocks."
     ],
     video_url: "",
     teacher_name: "",
@@ -77,12 +77,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g8",
     grade: "Computer Science",
-    title: "Grade 8 — Digital Systems & Algorithmic Problem Solving",
+    title: "Grade 8 — Digital Systems & Problem Solving",
     description:
-      "Students analyze how digital systems exchange data and build a logic-driven project using nested conditions, counters, and clean flow control.",
+      "Students examine how digital tools work together and build a structured project applying conditions and clear flow.",
     outcomes: [
-      "Break down a technical system into clear functional parts.",
-      "Implement logical conditions and state variables accurately."
+      "Break a task into clear functional steps.",
+      "Use conditions and counters accurately in a project."
     ],
     video_url: "",
     teacher_name: "",
@@ -94,12 +94,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g9",
     grade: "Computer Science",
-    title: "Grade 9 — Networking Architecture & Interactive Application",
+    title: "Grade 9 — Architecture & Interactive Project",
     description:
-      "Students present a structured network and data-flow model alongside a modular interactive application demonstrating reusable logic and clear user feedback.",
+      "Students present a clear overview of a digital setup paired with an interactive project showing clean structure and feedback.",
     outcomes: [
-      "Explain end-to-end communication concepts in modern digital systems.",
-      "Structure modular logic and responsive interactions effectively."
+      "Explain how core components connect in a digital project.",
+      "Build a clear, organized interactive solution."
     ],
     video_url: "",
     teacher_name: "",
@@ -111,12 +111,12 @@ window.SEED_PROJECTS = [
   {
     id: "cs-g11",
     grade: "Computer Science",
-    title: "Grade 11 — Systems Design & Computational Project",
+    title: "Grade 11 — Design & Computational Project",
     description:
-      "Students design a comprehensive system architecture overview and build a complete computational or simulation project with structured logic and clear documentation.",
+      "Students present a structured digital project with clear logic, organized steps, and a concise summary of their work.",
     outcomes: [
-      "Evaluate system components, data flow, and design trade-offs.",
-      "Deliver a well-structured computational project and technical summary."
+      "Plan and structure a digital project clearly.",
+      "Communicate project logic and outcomes concisely."
     ],
     video_url: "",
     teacher_name: "",
