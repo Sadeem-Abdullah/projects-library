@@ -7,6 +7,6 @@
  *   2. anon / public key (NEVER paste the service_role key here!)
  */
 window.SUPABASE_CONFIG = {
-  url: "https://qokqsalomswvhbhgxrcc.supabase.co",
+  url: "[https://qokqsalomswvhbhgxrcc.supabase.co](https://qokqsalomswvhbhgxrcc.supabase.co)",
   anonKey: "sb_publishable_Vw70ZD6tyd9ZUswweorgqQ_7UzuMhA1"
 };
