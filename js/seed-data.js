@@ -1,370 +1,264 @@
-window.GRADES_META = [
-  { grade: "Computer", slug: "computer", short: "Cmpt", label: "Computer", color: "#0F6E8C", w: "clamp(66px,11vw,92px)", h: "clamp(208px,34vw,286px)" },
-  { grade: "French",           slug: "french",           short: "FR", label: "French",           color: "#1B7F79", w: "clamp(64px,10.5vw,90px)", h: "clamp(200px,33vw,276px)" },
-  { grade: "Social Studies",   slug: "social-studies",   short: "SS", label: "Social Studies",   color: "#B8532A", w: "clamp(68px,11.5vw,94px)", h: "clamp(215px,35vw,296px)" }
-];
+// Seed data for Computer Science (Grades 4, 5, 6, 7, 8, 9, 11)
+// Each grade contains two projects and its corresponding video asset.
 
-window.SEED_PROJECTS = [
-  // ================= COMPUTER SCIENCE (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
+const SEED_PROJECTS = [
+  // Grade 4 - grade4 video.mp4
   {
-    id: "cs-g4",
-    grade: "Computer Science",
-    title: "Grade 4 — Basic Devices & Simple Blocks",
-    description:
-      "Students identify basic computer parts and build a short interactive sequence using simple motion and visual blocks.",
+    id: "cs-g4-p1",
+    subject: "Computer Science",
+    grade: "4",
+    title: "Building My First Network",
+    description: "Students learned basic networking concepts by designing a visual network model, developing their presentation and digital design skills.",
     outcomes: [
-      "Identify basic digital devices and their everyday roles.",
-      "Create a short interactive sequence using simple blocks."
+      "Understand basic networking concepts",
+      "Design a visual network diagram using PowerPoint",
+      "Develop presentation and digital design skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:00:00Z",
-    updated_at: "2026-01-10T08:00:00Z"
+    video_url: "videos/grade4 video.mp4",
+    video_label: "Grade 4 Showcase Video (grade4 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Created using PowerPoint with visual icons representing connected devices.",
+    status: "published"
   },
   {
-    id: "cs-g5",
-    grade: "Computer Science",
-    title: "Grade 5 — Connections & Interactive Story",
-    description:
-      "Students explore simple connections and design an interactive story or sequence using clear events and loops.",
+    id: "cs-g4-p2",
+    subject: "Computer Science",
+    grade: "4",
+    title: "Microsoft Word Project",
+    description: "Students practiced creating and formatting documents, improving their digital literacy and ability to communicate their work.",
     outcomes: [
-      "Recognize how connected devices share information.",
-      "Use events and loops to guide interactive actions."
+      "Create and structure a document in Microsoft Word",
+      "Practice typing and text formatting",
+      "Communicate ideas clearly in written form"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:01:00Z",
-    updated_at: "2026-01-10T08:01:00Z"
-  },
-  {
-    id: "cs-g6",
-    grade: "Computer Science",
-    title: "Grade 6 — Data Flow & Logic Blocks",
-    description:
-      "Students trace how data moves in a digital task and build a project using conditions, variables, and clear steps.",
-    outcomes: [
-      "Trace basic data movement in a digital task.",
-      "Apply conditions and variables in an interactive project."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:02:00Z",
-    updated_at: "2026-01-10T08:02:00Z"
-  },
-  {
-    id: "cs-g7",
-    grade: "Computer Science",
-    title: "Grade 7 — System Structure & Multi-Step Logic",
-    description:
-      "Students map out simple system parts and create a structured project using messages, variables, and organized steps.",
-    outcomes: [
-      "Identify key parts of a digital system and their roles.",
-      "Coordinate multi-step actions clearly using logic blocks."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:03:00Z",
-    updated_at: "2026-01-10T08:03:00Z"
-  },
-  {
-    id: "cs-g8",
-    grade: "Computer Science",
-    title: "Grade 8 — Digital Systems & Problem Solving",
-    description:
-      "Students examine how digital tools work together and build a structured project applying conditions and clear flow.",
-    outcomes: [
-      "Break a task into clear functional steps.",
-      "Use conditions and counters accurately in a project."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:04:00Z",
-    updated_at: "2026-01-10T08:04:00Z"
-  },
-  {
-    id: "cs-g9",
-    grade: "Computer Science",
-    title: "Grade 9 — Architecture & Interactive Project",
-    description:
-      "Students present a clear overview of a digital setup paired with an interactive project showing clean structure and feedback.",
-    outcomes: [
-      "Explain how core components connect in a digital project.",
-      "Build a clear, organized interactive solution."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:05:00Z",
-    updated_at: "2026-01-10T08:05:00Z"
-  },
-  {
-    id: "cs-g11",
-    grade: "Computer Science",
-    title: "Grade 11 — Design & Computational Project",
-    description:
-      "Students present a structured digital project with clear logic, organized steps, and a concise summary of their work.",
-    outcomes: [
-      "Plan and structure a digital project clearly.",
-      "Communicate project logic and outcomes concisely."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:06:00Z",
-    updated_at: "2026-01-10T08:06:00Z"
+    video_url: "videos/grade4 video.mp4",
+    video_label: "Grade 4 Showcase Video (grade4 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Focused on document layout, typing accuracy, and visual formatting.",
+    status: "published"
   },
 
-  // ================= FRENCH (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
+  // Grade 5 - grade5 projects .mp4
   {
-    id: "fr-g4",
-    grade: "French",
-    title: "Grade 4 — Greetings & My Name in French",
-    description:
-      "Students practice basic French greetings, introduce their name, and share simple classroom words with clear pronunciation.",
+    id: "cs-g5-p1",
+    subject: "Computer Science",
+    grade: "5",
+    title: "Online Security",
+    description: "Students explored online risks and personal data protection, developing their digital awareness and research skills.",
     outcomes: [
-      "Use common French greetings and introduce oneself simply.",
-      "Recognize and pronounce basic everyday French words."
+      "Identify potential online risks",
+      "Apply practical strategies to protect personal data",
+      "Strengthen digital safety awareness and research skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:10:00Z",
-    updated_at: "2026-01-10T08:10:00Z"
+    video_url: "videos/grade5 projects .mp4",
+    video_label: "Grade 5 Showcase Video (grade5 projects .mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Presented through student slides covering safe online habits and privacy protection.",
+    status: "published"
   },
   {
-    id: "fr-g5",
-    grade: "French",
-    title: "Grade 5 — Self-Introduction & School Objects",
-    description:
-      "Students introduce their age, family, and school supplies in French using short sentences and simple questions.",
+    id: "cs-g5-p2",
+    subject: "Computer Science",
+    grade: "5",
+    title: "My Moving Sprite",
+    description: "Students created a Scratch animation, developing basic coding, sequencing, and logical thinking skills.",
     outcomes: [
-      "Form short sentences about oneself and school items in French.",
-      "Ask and answer basic personal questions clearly."
+      "Select custom sprites and backdrops in Scratch",
+      "Sequence coding blocks to animate movement, speech, and thoughts",
+      "Build foundational coding and logical thinking skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:11:00Z",
-    updated_at: "2026-01-10T08:11:00Z"
-  },
-  {
-    id: "fr-g6",
-    grade: "French",
-    title: "Grade 6 — Daily Routine & Everyday French Dialogue",
-    description:
-      "Students describe daily activities and present a short French dialogue covering routines, preferences, and polite expressions.",
-    outcomes: [
-      "Describe daily routines using high-frequency French verbs.",
-      "Participate in a short everyday conversation in French."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:12:00Z",
-    updated_at: "2026-01-10T08:12:00Z"
-  },
-  {
-    id: "fr-g7",
-    grade: "French",
-    title: "Grade 7 — My Environment & Structured French Exchange",
-    description:
-      "Students present their neighborhood, hobbies, and interests in French and build a connected exchange using clear descriptive phrases.",
-    outcomes: [
-      "Use descriptive adjectives and common expressions in French.",
-      "Maintain a clear, connected dialogue on familiar topics."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:13:00Z",
-    updated_at: "2026-01-10T08:13:00Z"
-  },
-  {
-    id: "fr-g8",
-    grade: "French",
-    title: "Grade 8 — Experiences, Plans & Conversational French",
-    description:
-      "Students share past experiences and future plans in French through a structured presentation and an interactive conversational exchange.",
-    outcomes: [
-      "Express ideas across familiar time frames in French.",
-      "Communicate opinions and preferences with clear phrasing."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:14:00Z",
-    updated_at: "2026-01-10T08:14:00Z"
-  },
-  {
-    id: "fr-g9",
-    grade: "French",
-    title: "Grade 9 — Cultural Topics & Fluent French Dialogue",
-    description:
-      "Students explore a cultural or everyday theme in French and deliver a cohesive presentation paired with a natural dialogue.",
-    outcomes: [
-      "Organize ideas logically in spoken or written French.",
-      "Respond naturally to questions during a French exchange."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:15:00Z",
-    updated_at: "2026-01-10T08:15:00Z"
-  },
-  {
-    id: "fr-g11",
-    grade: "French",
-    title: "Grade 11 — Analytical Expression & French Presentation",
-    description:
-      "Students present a detailed topic in French supported by structured arguments, relevant vocabulary, and clear communication.",
-    outcomes: [
-      "Present information and viewpoints clearly in French.",
-      "Demonstrate accuracy and coherence across extended expression."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:16:00Z",
-    updated_at: "2026-01-10T08:16:00Z"
+    video_url: "videos/grade5 projects .mp4",
+    video_label: "Grade 5 Showcase Video (grade5 projects .mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Built in Scratch using motion, looks, and control blocks.",
+    status: "published"
   },
 
-  // ================= SOCIAL STUDIES (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
+  // Grade 6 - grade6 video.mp4
   {
-    id: "ss-g4",
-    grade: "Social Studies",
-    title: "Grade 4 — My Community & Simple Maps",
-    description:
-      "Students locate places on a simple map and share how helpers and community members support their neighborhood.",
+    id: "cs-g6-p1",
+    subject: "Computer Science",
+    grade: "6",
+    title: "Sports Event Data",
+    description: "Students cleaned and organized data using Excel, improving their data management and analytical skills.",
     outcomes: [
-      "Read simple map symbols and locate key places.",
-      "Recognize roles and responsibilities within the local community."
+      "Clean and organize raw sports event data in Microsoft Excel",
+      "Structure tables for clarity and readability",
+      "Develop data management and analytical skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:20:00Z",
-    updated_at: "2026-01-10T08:20:00Z"
+    video_url: "videos/grade6 video.mp4",
+    video_label: "Grade 6 Showcase Video (grade6 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Worked with spreadsheet tables to clean and categorize event records.",
+    status: "published"
   },
   {
-    id: "ss-g5",
-    grade: "Social Studies",
-    title: "Grade 5 — Landforms, Directions & Civic Roles",
-    description:
-      "Students identify directions, landforms, and places on a map while explaining how citizens contribute to community life.",
+    id: "cs-g6-p2",
+    subject: "Computer Science",
+    grade: "6",
+    title: "Space Explorer Game",
+    description: "Students developed a Scratch game using variables, loops, and conditions, strengthening their programming and problem-solving skills.",
     outcomes: [
-      "Use cardinal directions and map features to describe locations.",
-      "Explain everyday examples of responsible citizenship."
+      "Create an interactive space game in Scratch",
+      "Use variables such as score and energy along with loops and conditions",
+      "Strengthen programming logic and problem-solving skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:21:00Z",
-    updated_at: "2026-01-10T08:21:00Z"
+    video_url: "videos/grade6 video.mp4",
+    video_label: "Grade 6 Showcase Video (grade6 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Interactive Scratch game tracking player score and energy states.",
+    status: "published"
+  },
+
+  // Grade 7 - grade7 video.mp4
+  {
+    id: "cs-g7-p1",
+    subject: "Computer Science",
+    grade: "7",
+    title: "My Favorite Things",
+    description: "Students created interactive Google Forms, developing their digital organization and collaboration skills.",
+    outcomes: [
+      "Design and customize an interactive Google Form",
+      "Add clear titles, descriptions, and varied question types",
+      "Practice digital organization and pair collaboration"
+    ],
+    video_url: "videos/grade7 video.mp4",
+    video_label: "Grade 7 Showcase Video (grade7 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Completed in pairs with tailored form themes and multiple question formats.",
+    status: "published"
   },
   {
-    id: "ss-g6",
-    grade: "Social Studies",
-    title: "Grade 6 — Regions, Resources & Community Needs",
-    description:
-      "Students examine regional features and natural resources alongside community needs and cooperative solutions.",
+    id: "cs-g7-p2",
+    subject: "Computer Science",
+    grade: "7",
+    title: "Two Connected Screens",
+    description: "Students designed a two-screen mobile app, learning interface design, screen navigation, and basic programming.",
     outcomes: [
-      "Connect geographic features and resources to how people live.",
-      "Analyze community needs and practical civic actions."
+      "Design a two-screen mobile interface in MIT App Inventor",
+      "Connect screens using interactive button navigation",
+      "Apply foundational mobile UI and event-driven programming concepts"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:22:00Z",
-    updated_at: "2026-01-10T08:22:00Z"
+    video_url: "videos/grade7 video.mp4",
+    video_label: "Grade 7 Showcase Video (grade7 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Built with MIT App Inventor linking two screens via button actions.",
+    status: "published"
+  },
+
+  // Grade 8 - grade8 video.mp4
+  {
+    id: "cs-g8-p1",
+    subject: "Computer Science",
+    grade: "8",
+    title: "Excel Functions – Food Categories",
+    description: "Students applied Excel functions to organize and analyze data, improving their spreadsheet and analytical skills.",
+    outcomes: [
+      "Apply Excel functions to food category datasets",
+      "Organize and summarize quantitative information",
+      "Strengthen spreadsheet modeling and analytical skills"
+    ],
+    video_url: "videos/grade8 video.mp4",
+    video_label: "Grade 8 Showcase Video (grade8 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Focused on Excel functions for grouping and analyzing food category data.",
+    status: "published"
   },
   {
-    id: "ss-g7",
-    grade: "Social Studies",
-    title: "Grade 7 — Historical Timelines & Social Institutions",
-    description:
-      "Students sequence historical events and locations while exploring how social institutions shape communities.",
+    id: "cs-g8-p2",
+    subject: "Computer Science",
+    grade: "8",
+    title: "My Shopping List",
+    description: "Students built an app using MIT App Inventor and TinyDB, learning interface design and basic data storage.",
     outcomes: [
-      "Interpret timelines, maps, and historical context accurately.",
-      "Describe how institutions support social order and cooperation."
+      "Build a shopping list mobile app with checkboxes in MIT App Inventor",
+      "Persist checked items and user selections using TinyDB",
+      "Learn mobile interface design and local data storage"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:23:00Z",
-    updated_at: "2026-01-10T08:23:00Z"
+    video_url: "videos/grade8 video.mp4",
+    video_label: "Grade 8 Showcase Video (grade8 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Uses checkboxes and TinyDB so saved list states remain intact across sessions.",
+    status: "published"
+  },
+
+  // Grade 9 - grade9 video.mp4
+  {
+    id: "cs-g9-p1",
+    subject: "Computer Science",
+    grade: "9",
+    title: "Network Security Report",
+    description: "Students explored network protection measures, developing their research, critical thinking, and report-writing skills.",
+    outcomes: [
+      "Analyze network security needs for a small business environment",
+      "Recommend employee account security improvements and additional safeguards",
+      "Develop research, critical thinking, and technical report-writing skills"
+    ],
+    video_url: "videos/grade9 video.mp4",
+    video_label: "Grade 9 Showcase Video (grade9 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Structured report covering small-business network defense and account protection.",
+    status: "published"
   },
   {
-    id: "ss-g8",
-    grade: "Social Studies",
-    title: "Grade 8 — Geography, Trade & Public Responsibility",
-    description:
-      "Students analyze how geography and movement connect places while examining public responsibility and community decision-making.",
+    id: "cs-g9-p2",
+    subject: "Computer Science",
+    grade: "9",
+    title: "AI in Our Daily Life",
+    description: "Students investigated everyday AI applications, understanding their benefits and challenges while improving their research and presentation skills.",
     outcomes: [
-      "Examine geographic connections and human movement across regions.",
-      "Evaluate public responsibilities using clear real-world examples."
+      "Explain core artificial intelligence concepts and real-world applications",
+      "Evaluate key benefits and ethical or practical challenges of AI",
+      "Enhance research synthesis and presentation skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:24:00Z",
-    updated_at: "2026-01-10T08:24:00Z"
+    video_url: "videos/grade9 video.mp4",
+    video_label: "Grade 9 Showcase Video (grade9 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Presentation examining everyday AI use cases alongside benefits and challenges.",
+    status: "published"
+  },
+
+  // Grade 11 - grade11 video.mp4
+  {
+    id: "cs-g11-p1",
+    subject: "Computer Science",
+    grade: "11",
+    title: "Emerging Technology and Technology Law",
+    description: "Students explored future technologies or app privacy policies, developing their research, analytical, and digital awareness skills.",
+    outcomes: [
+      "Investigate future technology impacts on software or draft a privacy policy in Word",
+      "Analyze legal, ethical, and privacy considerations in technology",
+      "Strengthen research, analytical, and digital awareness skills"
+    ],
+    video_url: "videos/grade11 video.mp4",
+    video_label: "Grade 11 Showcase Video (grade11 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Completed in Microsoft Word focusing on emerging tech implications or privacy policies.",
+    status: "published"
   },
   {
-    id: "ss-g9",
-    grade: "Social Studies",
-    title: "Grade 9 — Historical Change & Civic Engagement",
-    description:
-      "Students investigate key historical developments and spatial patterns alongside contemporary civic and social topics.",
+    id: "cs-g11-p2",
+    subject: "Computer Science",
+    grade: "11",
+    title: "OpenCV Image Processing",
+    description: "Students used Python and OpenCV to edit and display images, gaining practical coding and image-processing skills.",
     outcomes: [
-      "Synthesize historical and geographic evidence into a clear summary.",
-      "Discuss social issues and civic participation thoughtfully."
+      "Write Python code in Google Colab using OpenCV and Matplotlib",
+      "Perform image transformations such as a 90-degree rotation and render output",
+      "Gain practical programming and digital image-processing skills"
     ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:25:00Z",
-    updated_at: "2026-01-10T08:25:00Z"
-  },
-  {
-    id: "ss-g11",
-    grade: "Social Studies",
-    title: "Grade 11 — Global Connections & Social Analysis",
-    description:
-      "Students present a structured analysis linking geography, historical context, and social or civic themes with clear evidence.",
-    outcomes: [
-      "Analyze complex social and geographic relationships systematically.",
-      "Communicate well-supported findings in a structured presentation."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:26:00Z",
-    updated_at: "2026-12-08T22:57:00Z"
+    video_url: "videos/grade11 video.mp4",
+    video_label: "Grade 11 Showcase Video (grade11 video.mp4)",
+    teacher_name: "Sadeem Abdullah",
+    additional_info: "Implemented in Google Colab using Python, OpenCV (90-degree rotation), and Matplotlib.",
+    status: "published"
   }
 ];
+
+if (typeof window !== "undefined") {
+  window.SEED_PROJECTS = SEED_PROJECTS;
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { SEED_PROJECTS };
+}
