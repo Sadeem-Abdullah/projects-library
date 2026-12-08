@@ -1,24 +1,20 @@
 window.GRADES_META = [
-  { grade: "Grade 4",  slug: "grade-4",  short: "G4",  label: "Grade 4",  color: "#0F6E8C", w: "clamp(62px,10.5vw,86px)", h: "clamp(195px,32vw,268px)" },
-  { grade: "Grade 5",  slug: "grade-5",  short: "G5",  label: "Grade 5",  color: "#1B7F79", w: "clamp(66px,11vw,92px)",   h: "clamp(208px,34vw,286px)" },
-  { grade: "Grade 6",  slug: "grade-6",  short: "G6",  label: "Grade 6",  color: "#2E7D4F", w: "clamp(60px,10vw,84px)",   h: "clamp(190px,31vw,260px)" },
-  { grade: "Grade 7",  slug: "grade-7",  short: "G7",  label: "Grade 7",  color: "#A66A12", w: "clamp(68px,11.5vw,94px)", h: "clamp(215px,35vw,296px)" },
-  { grade: "Grade 8",  slug: "grade-8",  short: "G8",  label: "Grade 8",  color: "#B8532A", w: "clamp(62px,10.5vw,86px)", h: "clamp(200px,33vw,274px)" },
-  { grade: "Grade 9",  slug: "grade-9",  short: "G9",  label: "Grade 9",  color: "#8E3B5E", w: "clamp(66px,11vw,92px)",   h: "clamp(212px,34vw,290px)" },
-  { grade: "Grade 11", slug: "grade-11", short: "G11", label: "Grade 11", color: "#3D4E8A", w: "clamp(70px,12vw,98px)",   h: "clamp(220px,36vw,304px)" }
+  { grade: "Computer ", slug: "computer", short: "Cmpt", label: "Computer", color: "#0F6E8C", w: "clamp(66px,11vw,92px)", h: "clamp(208px,34vw,286px)" },
+  { grade: "French",           slug: "french",           short: "FR", label: "French",           color: "#1B7F79", w: "clamp(64px,10.5vw,90px)", h: "clamp(200px,33vw,276px)" },
+  { grade: "Social Studies",   slug: "social-studies",   short: "SS", label: "Social Studies",   color: "#B8532A", w: "clamp(68px,11.5vw,94px)", h: "clamp(215px,35vw,296px)" }
 ];
 
 window.SEED_PROJECTS = [
+  // ================= COMPUTER SCIENCE (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
   {
-    id: "seed-g4-1",
-    grade: "Grade 4",
-    title: "Building My First Network",
-    description: "Students create a PowerPoint presentation that illustrates a simple computer network. They identify desktop computers, a switch, a router, and a tablet, and show how devices connect through wired and wireless connections. They also animate data packets to demonstrate how information travels across a network.",
+    id: "cs-g4",
+    grade: "Computer Science",
+    title: "Grade 4 — My First Network & Moving Sprite",
+    description:
+      "Students illustrate a simple home or classroom network with connected devices and data flow, and build a basic Scratch animation showing movement, speech, and simple motion blocks.",
     outcomes: [
-      "Identify the main devices in a simple computer network.",
-      "Understand wired and wireless connections.",
-      "Explain how data packets travel between devices.",
-      "Use PowerPoint shapes, images, connections, and animations to create a visual network model."
+      "Identify basic devices and how information moves between them.",
+      "Create a short interactive sequence using basic motion and looks blocks."
     ],
     video_url: "",
     teacher_name: "",
@@ -28,33 +24,118 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T08:00:00Z"
   },
   {
-    id: "seed-g4-2",
-    grade: "Grade 4",
-    title: "Report in Word",
-    description: "Students complete the textbook project on page 108 using Microsoft Word. They create a finished document following the textbook instructions and record a short video explaining their work in their own words.",
+    id: "cs-g5",
+    grade: "Computer Science",
+    title: "Grade 5 — Network Connections & Interactive Story",
+    description:
+      "Students model wired and wireless network connections and design an interactive story or game using events, loops, and visual dialogue.",
     outcomes: [
-      "Apply Microsoft Word skills to complete a practical task.",
-      "Follow written instructions to produce a finished document.",
-      "Explain their work and communicate their ideas confidently."
+      "Differentiate between wired and wireless connections in a network diagram.",
+      "Use events and loops to control character actions smoothly."
     ],
     video_url: "",
     teacher_name: "",
-    additional_info: "Note: The specific task details from textbook page 108 can be added later by the teacher.",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:01:00Z",
+    updated_at: "2026-01-10T08:01:00Z"
+  },
+  {
+    id: "cs-g6",
+    grade: "Computer Science",
+    title: "Grade 6 — Data Packets & Scratch Game Logic",
+    description:
+      "Students demonstrate how data packets travel across a network and build a Scratch project using variables, conditions, and score tracking.",
+    outcomes: [
+      "Explain how data packets help send information reliably.",
+      "Apply conditional statements and variables in an interactive project."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:02:00Z",
+    updated_at: "2026-01-10T08:02:00Z"
+  },
+  {
+    id: "cs-g7",
+    grade: "Computer Science",
+    title: "Grade 7 — Network Topology & Structured Programming",
+    description:
+      "Students design a structured network layout with clear roles for nodes and routers, and develop a multi-scene program using broadcast messages and variables.",
+    outcomes: [
+      "Map out core network components and their communication roles.",
+      "Coordinate actions across scenes using events and variables."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:03:00Z",
+    updated_at: "2026-01-10T08:03:00Z"
+  },
+  {
+    id: "cs-g8",
+    grade: "Computer Science",
+    title: "Grade 8 — Digital Systems & Algorithmic Problem Solving",
+    description:
+      "Students analyze how digital systems exchange data and build a logic-driven project using nested conditions, counters, and clean flow control.",
+    outcomes: [
+      "Break down a technical system into clear functional parts.",
+      "Implement logical conditions and state variables accurately."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:04:00Z",
+    updated_at: "2026-01-10T08:04:00Z"
+  },
+  {
+    id: "cs-g9",
+    grade: "Computer Science",
+    title: "Grade 9 — Networking Architecture & Interactive Application",
+    description:
+      "Students present a structured network and data-flow model alongside a modular interactive application demonstrating reusable logic and clear user feedback.",
+    outcomes: [
+      "Explain end-to-end communication concepts in modern digital systems.",
+      "Structure modular logic and responsive interactions effectively."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
     status: "published",
     created_at: "2026-01-10T08:05:00Z",
     updated_at: "2026-01-10T08:05:00Z"
   },
   {
-    id: "seed-g5-1",
-    grade: "Grade 5",
-    title: "Online Security Presentation",
-    description: "Students create a presentation about online security. They explain why online security matters, identify a risk associated with a software program, and present practical ideas for protecting personal information and staying safe online.",
+    id: "cs-g11",
+    grade: "Computer Science",
+    title: "Grade 11 — Systems Design & Computational Project",
+    description:
+      "Students design a comprehensive system architecture overview and build a complete computational or simulation project with structured logic and clear documentation.",
     outcomes: [
-      "Understand the importance of online security.",
-      "Identify potential online risks.",
-      "Suggest practical ways to protect personal information.",
-      "Organize information into clear and visually consistent presentation slides.",
-      "Use images responsibly and credit their owners."
+      "Evaluate system components, data flow, and design trade-offs.",
+      "Deliver a well-structured computational project and technical summary."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:06:00Z",
+    updated_at: "2026-01-10T08:06:00Z"
+  },
+
+  // ================= FRENCH (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
+  {
+    id: "fr-g4",
+    grade: "French",
+    title: "Grade 4 — Greetings & My Name in French",
+    description:
+      "Students practice basic French greetings, introduce their name, and share simple classroom words with clear pronunciation.",
+    outcomes: [
+      "Use common French greetings and introduce oneself simply.",
+      "Recognize and pronounce basic everyday French words."
     ],
     video_url: "",
     teacher_name: "",
@@ -64,16 +145,82 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T08:10:00Z"
   },
   {
-    id: "seed-g5-2",
-    grade: "Grade 5",
-    title: "My Moving Sprite",
-    description: 'Students create a Scratch animation using a new sprite and backdrop. They arrange programming blocks to make the sprite move, think, turn around, return to its position, and say "Hello!".',
+    id: "fr-g5",
+    grade: "French",
+    title: "Grade 5 — Self-Introduction & School Objects",
+    description:
+      "Students introduce their age, family, and school supplies in French using short sentences and simple questions.",
     outcomes: [
-      "Select and customize a sprite and backdrop.",
-      "Arrange programming blocks in the correct sequence.",
-      "Use Motion and Looks blocks.",
-      "Understand how events and instructions control a sprite.",
-      "Develop sequencing and logical thinking skills."
+      "Form short sentences about oneself and school items in French.",
+      "Ask and answer basic personal questions clearly."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:11:00Z",
+    updated_at: "2026-01-10T08:11:00Z"
+  },
+  {
+    id: "fr-g6",
+    grade: "French",
+    title: "Grade 6 — Daily Routine & Everyday French Dialogue",
+    description:
+      "Students describe daily activities and present a short French dialogue covering routines, preferences, and polite expressions.",
+    outcomes: [
+      "Describe daily routines using high-frequency French verbs.",
+      "Participate in a short everyday conversation in French."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:12:00Z",
+    updated_at: "2026-01-10T08:12:00Z"
+  },
+  {
+    id: "fr-g7",
+    grade: "French",
+    title: "Grade 7 — My Environment & Structured French Exchange",
+    description:
+      "Students present their neighborhood, hobbies, and interests in French and build a connected exchange using clear descriptive phrases.",
+    outcomes: [
+      "Use descriptive adjectives and common expressions in French.",
+      "Maintain a clear, connected dialogue on familiar topics."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:13:00Z",
+    updated_at: "2026-01-10T08:13:00Z"
+  },
+  {
+    id: "fr-g8",
+    grade: "French",
+    title: "Grade 8 — Experiences, Plans & Conversational French",
+    description:
+      "Students share past experiences and future plans in French through a structured presentation and an interactive conversational exchange.",
+    outcomes: [
+      "Express ideas across familiar time frames in French.",
+      "Communicate opinions and preferences with clear phrasing."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:14:00Z",
+    updated_at: "2026-01-10T08:14:00Z"
+  },
+  {
+    id: "fr-g9",
+    grade: "French",
+    title: "Grade 9 — Cultural Topics & Fluent French Dialogue",
+    description:
+      "Students explore a cultural or everyday theme in French and deliver a cohesive presentation paired with a natural dialogue.",
+    outcomes: [
+      "Organize ideas logically in spoken or written French.",
+      "Respond naturally to questions during a French exchange."
     ],
     video_url: "",
     teacher_name: "",
@@ -83,16 +230,33 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T08:15:00Z"
   },
   {
-    id: "seed-g6-1",
-    grade: "Grade 6",
-    title: "Clean and Organize Sports Event Data",
-    description: "Students use Microsoft Excel to clean and organize a spreadsheet containing student ticket information for different sports events. They apply consistent formatting, change the date format to Long Date, remove the row containing missing data, and organize the spreadsheet.",
+    id: "fr-g11",
+    grade: "French",
+    title: "Grade 11 — Analytical Expression & French Presentation",
+    description:
+      "Students present a detailed topic in French supported by structured arguments, relevant vocabulary, and clear communication.",
     outcomes: [
-      "Recognize incomplete and inconsistent data.",
-      "Format spreadsheet information consistently.",
-      "Identify and remove incomplete records.",
-      "Improve data quality and organization.",
-      "Understand why accurate data matters."
+      "Present information and viewpoints clearly in French.",
+      "Demonstrate accuracy and coherence across extended expression."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:16:00Z",
+    updated_at: "2026-01-10T08:16:00Z"
+  },
+
+  // ================= SOCIAL STUDIES (7 Pages: Grades 4, 5, 6, 7, 8, 9, 11) =================
+  {
+    id: "ss-g4",
+    grade: "Social Studies",
+    title: "Grade 4 — My Community & Simple Maps",
+    description:
+      "Students locate places on a simple map and share how helpers and community members support their neighborhood.",
+    outcomes: [
+      "Read simple map symbols and locate key places.",
+      "Recognize roles and responsibilities within the local community."
     ],
     video_url: "",
     teacher_name: "",
@@ -102,16 +266,82 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T08:20:00Z"
   },
   {
-    id: "seed-g6-2",
-    grade: "Grade 6",
-    title: "Space Explorer Game",
-    description: "Students create a Space Explorer game in Scratch by following the textbook project. The game uses score and energy variables, loops, and if-then conditions, with code for different sprites and the game stage.",
+    id: "ss-g5",
+    grade: "Social Studies",
+    title: "Grade 5 — Landforms, Directions & Civic Roles",
+    description:
+      "Students identify directions, landforms, and places on a map while explaining how citizens contribute to community life.",
     outcomes: [
-      "Create a working game using Scratch.",
-      "Use variables to manage score and energy.",
-      "Apply loops and conditional statements.",
-      "Understand how different sprites and scripts interact.",
-      "Explain how the game works."
+      "Use cardinal directions and map features to describe locations.",
+      "Explain everyday examples of responsible citizenship."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:21:00Z",
+    updated_at: "2026-01-10T08:21:00Z"
+  },
+  {
+    id: "ss-g6",
+    grade: "Social Studies",
+    title: "Grade 6 — Regions, Resources & Community Needs",
+    description:
+      "Students examine regional features and natural resources alongside community needs and cooperative solutions.",
+    outcomes: [
+      "Connect geographic features and resources to how people live.",
+      "Analyze community needs and practical civic actions."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:22:00Z",
+    updated_at: "2026-01-10T08:22:00Z"
+  },
+  {
+    id: "ss-g7",
+    grade: "Social Studies",
+    title: "Grade 7 — Historical Timelines & Social Institutions",
+    description:
+      "Students sequence historical events and locations while exploring how social institutions shape communities.",
+    outcomes: [
+      "Interpret timelines, maps, and historical context accurately.",
+      "Describe how institutions support social order and cooperation."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:23:00Z",
+    updated_at: "2026-01-10T08:23:00Z"
+  },
+  {
+    id: "ss-g8",
+    grade: "Social Studies",
+    title: "Grade 8 — Geography, Trade & Public Responsibility",
+    description:
+      "Students analyze how geography and movement connect places while examining public responsibility and community decision-making.",
+    outcomes: [
+      "Examine geographic connections and human movement across regions.",
+      "Evaluate public responsibilities using clear real-world examples."
+    ],
+    video_url: "",
+    teacher_name: "",
+    additional_info: "",
+    status: "published",
+    created_at: "2026-01-10T08:24:00Z",
+    updated_at: "2026-01-10T08:24:00Z"
+  },
+  {
+    id: "ss-g9",
+    grade: "Social Studies",
+    title: "Grade 9 — Historical Change & Civic Engagement",
+    description:
+      "Students investigate key historical developments and spatial patterns alongside contemporary civic and social topics.",
+    outcomes: [
+      "Synthesize historical and geographic evidence into a clear summary.",
+      "Discuss social issues and civic participation thoughtfully."
     ],
     video_url: "",
     teacher_name: "",
@@ -121,155 +351,20 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T08:25:00Z"
   },
   {
-    id: "seed-g7-1",
-    grade: "Grade 7",
-    title: "Google Forms – My Favorite Things",
-    description: 'Working in pairs, students create a Google Form titled "My Favorite Things". They customize the theme, add a title and description, and organize six or more questions into two sections. They use different question types, including short answer, multiple choice, checkboxes, and dropdown.',
+    id: "ss-g11",
+    grade: "Social Studies",
+    title: "Grade 11 — Global Connections & Social Analysis",
+    description:
+      "Students present a structured analysis linking geography, historical context, and social or civic themes with clear evidence.",
     outcomes: [
-      "Create and customize an online form.",
-      "Organize questions into sections.",
-      "Choose suitable question types.",
-      "Collect information digitally.",
-      "Collaborate with a partner."
+      "Analyze complex social and geographic relationships systematically.",
+      "Communicate well-supported findings in a structured presentation."
     ],
     video_url: "",
     teacher_name: "",
     additional_info: "",
     status: "published",
-    created_at: "2026-01-10T08:30:00Z",
-    updated_at: "2026-01-10T08:30:00Z"
-  },
-  {
-    id: "seed-g7-2",
-    grade: "Grade 7",
-    title: "Two Connected Screens",
-    description: "Students design a two-screen application using MIT App Inventor. The first screen includes a button that opens the second screen. Students create their own design and content, using the Login Page example from class as inspiration.",
-    outcomes: [
-      "Design a simple multi-screen application.",
-      "Use visual components to create an interface.",
-      "Add a button to navigate between screens.",
-      "Use Blocks to control application behavior.",
-      "Develop creativity and problem-solving skills."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:35:00Z",
-    updated_at: "2026-01-10T08:35:00Z"
-  },
-  {
-    id: "seed-g8-1",
-    grade: "Grade 8",
-    title: "Excel Functions – Food Categories",
-    description: "Students use Microsoft Excel functions to organize and analyze a food categories dataset. They apply TRANSPOSE, UNIQUE, FILTER, and XLOOKUP to rearrange data, identify unique categories, filter fruit items, and find the category of Pasta.",
-    outcomes: [
-      "Use Excel functions to manipulate data.",
-      "Apply TRANSPOSE to rearrange information.",
-      "Use UNIQUE to extract distinct values.",
-      "Use FILTER to display selected records.",
-      "Use XLOOKUP to retrieve information.",
-      "Understand how formulas make data analysis more efficient."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:40:00Z",
-    updated_at: "2026-01-10T08:40:00Z"
-  },
-  {
-    id: "seed-g8-2",
-    grade: "Grade 8",
-    title: "Shopping List",
-    description: "Students create a one-screen shopping list application using MIT App Inventor and TinyDB. The app includes three CheckBox components representing different shopping items. TinyDB saves each item's checked or unchecked status and retrieves it when the application is reopened.",
-    outcomes: [
-      "Design a simple application interface.",
-      "Use CheckBox components.",
-      "Understand local data storage using TinyDB.",
-      "Save and retrieve information.",
-      "Understand how applications retain data after closing."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:45:00Z",
-    updated_at: "2026-01-10T08:45:00Z"
-  },
-  {
-    id: "seed-g9-1",
-    grade: "Grade 9",
-    title: "Network Security Report",
-    description: "Students create a Microsoft Word report about network security measures for a small business. They recommend ways to improve employee account security, describe two additional security measures, and explain one advantage and one disadvantage of these measures.",
-    outcomes: [
-      "Understand network security measures.",
-      "Research ways to protect employee accounts.",
-      "Make security recommendations.",
-      "Evaluate advantages and disadvantages.",
-      "Develop research and report-writing skills."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:50:00Z",
-    updated_at: "2026-01-10T08:50:00Z"
-  },
-  {
-    id: "seed-g9-2",
-    grade: "Grade 9",
-    title: "Artificial Intelligence in Our Daily Life",
-    description: "Students create a PowerPoint presentation explaining Artificial Intelligence and its applications in everyday life. They include real-life examples such as voice assistants, content recommendations, and facial recognition, and discuss the benefits and challenges of AI.",
-    outcomes: [
-      "Explain Artificial Intelligence in their own words.",
-      "Identify AI applications in everyday life.",
-      "Provide real-life examples.",
-      "Discuss the benefits and challenges of AI.",
-      "Develop research and presentation skills."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T08:55:00Z",
-    updated_at: "2026-01-10T08:55:00Z"
-  },
-  {
-    id: "seed-g11-1",
-    grade: "Grade 11",
-    title: "Emerging Technology and Technology Law",
-    description: "Students complete one of two Microsoft Word tasks.\nTask 1: Predict how emerging technologies such as Artificial Intelligence, cloud computing, and Augmented Reality could influence the features and performance of a drawing application over the next five to ten years.\nTask 2: Create a privacy policy for a drawing mobile application, covering data protection, intellectual property, and user rights.",
-    outcomes: [
-      "Understand emerging technologies and their possible impact.",
-      "Connect technological innovation with legal and ethical responsibilities.",
-      "Explore data protection and intellectual property.",
-      "Communicate technical and legal ideas clearly."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T09:00:00Z",
-    updated_at: "2026-01-10T09:00:00Z"
-  },
-  {
-    id: "seed-g11-2",
-    grade: "Grade 11",
-    title: "OpenCV Functions",
-    description: "Students work in Google Colab with Python, OpenCV, and Matplotlib. They arrange shuffled code snippets in the correct order, upload the image file flowers.jpg, rotate the image by 90 degrees, and display the result.",
-    outcomes: [
-      "Read and arrange code in the correct logical sequence.",
-      "Use Python in Google Colab.",
-      "Apply OpenCV functions to process an image.",
-      "Use Matplotlib to display the output.",
-      "Test and understand a simple image-processing program."
-    ],
-    video_url: "",
-    teacher_name: "",
-    additional_info: "",
-    status: "published",
-    created_at: "2026-01-10T09:05:00Z",
-    updated_at: "2026-01-10T09:05:00Z"
+    created_at: "2026-01-10T08:26:00Z",
+    updated_at: "2026-12-08T22:57:00Z"
   }
 ];
