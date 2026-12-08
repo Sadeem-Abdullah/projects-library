@@ -273,4 +273,3 @@ window.SEED_PROJECTS = [
     updated_at: "2026-01-10T09:05:00Z"
   }
 ];
-```[cite: 8]
