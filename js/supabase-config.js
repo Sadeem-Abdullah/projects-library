@@ -8,5 +8,5 @@
  */
 window.SUPABASE_CONFIG = {
   url: "https://qokqsalomswvhbhgxrcc.supabase.co",
-  anonKey: "مفتاح_الـ_anon_من_لوحة_المشروع"
+  anonKey: "sb_publishable_Vw70ZD6tyd9ZUswweorgqQ_7UzuMhA1"
 };
