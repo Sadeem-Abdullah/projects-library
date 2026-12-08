@@ -545,23 +545,21 @@
     return (
       '<section class="page">' +
       renderVideoSection(p.video_url) +
-      '<div class="illustration-card"><div><strong style="display:block;color:var(--ink);">Student Showcase</strong><span style="color:var(--muted);">Grade Level: ' +
-      esc(p.grade) +
-      '</span></div><a class="pill-btn small" href="#project/' +
-      encodeURIComponent(p.id) +
-      '">Direct Project Link</a></div>' +
-      (p.additional_info
-        ? '<div class="notes-box"><strong style="display:block;margin-bottom:4px;">Additional Project Information</strong><span>' +
-          esc(p.additional_info) +
-          "</span></div>"
-        : "") +
-      '</section><section class="page"><span class="chip" style="background:' +
+      '<div style="margin-top:14px;"><span class="chip" style="background:' +
       gm.color +
       '">' +
       esc(p.grade) +
-      '</span><h2 class="pt">' +
+      '</span><h2 class="pt" style="margin-top:10px;">' +
       esc(p.title) +
-      "</h2>" +
+      '</h2><div class="sec"><h3>Description</h3><p>' +
+      esc(p.description) +
+      "</p></div></div>" +
+      (p.additional_info
+        ? '<div class="notes-box"><strong style="display:block;margin-bottom:4px;">Notes</strong><span>' +
+          esc(p.additional_info) +
+          "</span></div>"
+        : "") +
+      '</section><section class="page">' +
       (p.teacher_name
         ? '<div class="meta-row"><span><strong>Teacher:</strong> ' +
           esc(p.teacher_name) +
@@ -569,11 +567,13 @@
           (p.updated_at ? "<span><strong>Updated:</strong> " + esc(formatDate(p.updated_at)) + "</span>" : "") +
           "</div>"
         : "") +
-      '<div class="sec"><h3>Project Description</h3><p>' +
-      esc(p.description) +
-      '</p></div><div class="sec"><h3>Learning Outcomes</h3><ul>' +
+      '<div class="sec"><h3>Learning Outcomes</h3><ul>' +
       outcomes.map((item) => "<li>" + esc(item) + "</li>").join("") +
-      "</ul></div></section>"
+      '</ul></div><div class="illustration-card"><div><strong style="display:block;color:var(--ink);">Direct Project Link</strong><span style="color:var(--muted);">' +
+      esc(p.grade) +
+      '</span></div><a class="pill-btn small" href="#project/' +
+      encodeURIComponent(p.id) +
+      '">Open Link</a></div></section>'
     );
   }
 
