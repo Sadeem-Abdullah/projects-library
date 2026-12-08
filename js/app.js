@@ -1,5 +1,3 @@
-### 2. استبدال محتوى `js/app.js` بالكامل:
-```javascript
 (function () {
   "use strict";
 
